@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/tepkool01/histogram-prototype#readme",
   "dependencies": {
-    "d3": "^6.0.0"
+    "d3": "7.9.0"
   }
 }
